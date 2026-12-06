@@ -1,11 +1,10 @@
 import { GalleryGrid } from "@/components/gallery-grid";
 import { galleries, type GalleryCategory } from "@/lib/gallery";
-import { listGalleryImages } from "@/lib/cloudinary";
-import { publicGalleryImages } from "@/lib/public-gallery";
+import { starterGalleryImages } from "@/lib/starter-gallery";
 
-export async function GalleryPage({ category }: { category: GalleryCategory }) {
+export function GalleryPage({ category }: { category: GalleryCategory }) {
   const gallery = galleries[category];
-  const images = await publicGalleryImages(category, listGalleryImages);
+  const images = starterGalleryImages[category];
 
   return (
     <main className="gallery-page">
