@@ -3,7 +3,7 @@ export function SiteFooter() {
     <footer className="site-footer">
       <p>Handmade ceramics by Lara Ashley.</p>
       <div>
-        <a className="footer-icon gmail-icon" href="mailto:lara.ashley@gmail.com" aria-label="Email Lara">
+        <a className="footer-icon gmail-icon" href="/contact" aria-label="Contact Lara">
           <svg aria-hidden="true" viewBox="0 0 24 24">
             <path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" strokeWidth="2.8" />
             <path d="M3.5 6.5v11" fill="none" stroke="currentColor" strokeWidth="2.8" />
@@ -17,7 +17,6 @@ export function SiteFooter() {
             <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" />
           </svg>
         </a>
-        <a href="/admin">Admin</a>
       </div>
     </footer>
   );

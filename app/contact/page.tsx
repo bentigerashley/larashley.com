@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 
+import { ContactForm } from "@/components/contact-form";
+
 export const metadata: Metadata = { title: "Contact" };
 
 export default function ContactPage() {
@@ -7,11 +9,8 @@ export default function ContactPage() {
     <main className="contact-page">
       <p className="eyebrow">Contact</p>
       <h1>Ask about the work</h1>
-      <p>For enquiries about functional ware or art pieces, email Lara directly.</p>
-      <a className="button" href="mailto:lara.ashley@gmail.com">lara.ashley@gmail.com</a>
-      <p className="social-contact">
-        You can also follow new work on <a href="https://www.instagram.com/larapottsceramics/" rel="noreferrer" target="_blank">Instagram</a>.
-      </p>
+      <p>For enquiries about a piece, commissions, or anything else, leave a message below.</p>
+      <ContactForm />
     </main>
   );
 }

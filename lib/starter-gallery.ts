@@ -1,13 +1,13 @@
 import burnin from "../burnin.jpg";
 import mugs from "../mugs.jpg";
 import seashell from "../seashell.jpg";
-import type { GalleryImage } from "@/lib/cloudinary";
+import type { GalleryImage } from "@/lib/gallery";
 import type { GalleryCategory } from "@/lib/gallery";
 
 export const starterGalleryImages = {
   functional: [
     {
-      publicId: "starter/mugs",
+      id: "starter/mugs",
       url: mugs.src,
       width: mugs.width,
       height: mugs.height,
@@ -16,14 +16,14 @@ export const starterGalleryImages = {
   ],
   art: [
     {
-      publicId: "starter/burnin",
+      id: "starter/burnin",
       url: burnin.src,
       width: burnin.width,
       height: burnin.height,
       alt: "Sculptural ceramic work with a weathered tree-like form",
     },
     {
-      publicId: "starter/seashell",
+      id: "starter/seashell",
       url: seashell.src,
       width: seashell.width,
       height: seashell.height,

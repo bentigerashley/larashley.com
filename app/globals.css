@@ -27,7 +27,7 @@ body:has(.admin-page) > .site-header,
 body:has(.admin-page) > .site-footer { display: none; }
 a { color: inherit; }
 img { max-width: 100%; }
-button, input { font: inherit; }
+button, input, textarea { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 :focus-visible { outline: 3px solid var(--celadon); outline-offset: 4px; }
 
@@ -52,7 +52,7 @@ h3 { font-size: 1.3rem; }
   padding: 2.5rem 0 1rem;
 }
 .brand { display: flex; flex-direction: column; align-items: center; gap: 0.8rem; text-align: center; text-decoration: none; }
-.brand img { width: 38px; height: 38px; }
+.brand img { width: 50px; height: 50px; }
 .brand span { font-family: Arial, Helvetica, sans-serif; font-size: 1.0625rem; letter-spacing: 0.18em; line-height: 1.5; text-transform: uppercase; }
 .site-header nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1.5rem; }
 .site-header nav a, .collection-links a { display: inline-flex; align-items: center; min-height: 44px; color: #716c66; font-family: "proxima-nova", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 300; letter-spacing: 1.87px; line-height: 1.5; text-decoration: none; text-transform: lowercase; }
@@ -80,7 +80,14 @@ main { min-height: 65vh; }
 
 .contact-page { min-height: 58vh; }
 .contact-page .button { margin-top: 1.5rem; }
-.social-contact { margin-top: 2rem; }
+.contact-form { margin-top: 2rem; }
+.contact-form fieldset { display: grid; min-width: 0; margin: 0; padding: 0; border: 0; }
+.contact-form label { margin: 1rem 0 .4rem; }
+.contact-form input, .contact-form textarea { width: 100%; min-height: 48px; padding: .8rem; border: 1px solid var(--mushroom); border-radius: 0; background: var(--paper); color: var(--espresso); }
+.contact-form textarea { resize: vertical; }
+.contact-form .button { justify-self: start; }
+.contact-form .form-status { margin-top: 1rem; }
+.contact-trap { display: none; }
 .button, .google-button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: .8rem 1.3rem; border: 0; border-radius: .2rem; background: var(--espresso); color: white; cursor: pointer; font-weight: 700; text-decoration: none; }
 .button:disabled { cursor: wait; opacity: .6; }
 
